@@ -1,6 +1,6 @@
 // Тексты сайта (места, маршруты, советы) — те же файлы, что грузит страница.
-import '../../translations.js';
-import '../../catalog.js';
+import '../data/translations.js';
+import '../data/catalog.js';
 import { VirtualFS, HOME } from '../src/fs.js';
 import { History } from '../src/history.js';
 import { Shell } from '../src/shell.js';

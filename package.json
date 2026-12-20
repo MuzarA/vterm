@@ -1,7 +1,7 @@
 {
-  "name": "babushka-os",
+  "name": "vterm",
   "version": "1.0.0",
-  "description": "БабушкаOS — терминал в браузере с виртуальной файловой системой",
+  "description": "Travel Horizon terminal: a browser terminal over a virtual file system",
   "type": "module",
   "private": true,
   "scripts": {
